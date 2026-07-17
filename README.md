@@ -11,7 +11,7 @@ To view the live site of this project, please visit:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Jitesh7891/CryptoVerse.git
+   git clone https://github.com/adityakumar70426/CryptoVerse-App.git
 2.**Navigate to the project directory:** 
 cd CryptoVerse
 
